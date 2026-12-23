@@ -64,3 +64,5 @@
 - **Email góp ý / báo thiếu chữ Hán, Nôm:** thichphucchinh2007@gmail.com
 - **Facebook:** https://facebook.com/shifu9h2305
 - **Zalo:** `0943168408`
+<img width="3360" height="5290" alt="han_nom_ui_showcase_light" src="https://github.com/user-attachments/assets/64a94ef7-32e7-47fd-b4a5-5c8f9fc1576a" />
+<img width="3360" height="5290" alt="han_nom_ui_showcase_dark" src="https://github.com/user-attachments/assets/6de9725b-2460-409d-98e1-a03b380365ab" />
